@@ -804,8 +804,7 @@ export function businessAiDc(c) {
     </div>
     <ol class="ai-caps">
       ${A.what.items.map(([ic, t, d, tag], i) => `<li>
-        <div class="ai-cap-top"><span class="ai-cap-no">${String(i + 1).padStart(2, '0')}</span></div>
-        ${tag ? `<em class="ai-cap-tag">${esc(tag)}</em>` : ''}
+        <div class="ai-cap-top">${tag ? `<em class="ai-cap-tag">${esc(tag)}</em>` : '<span></span>'}<span class="ai-cap-no">${String(i + 1).padStart(2, '0')}</span></div>
         <strong>${esc(t)}</strong>
         <p>${esc(d)}</p>
       </li>`).join('')}
