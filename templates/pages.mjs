@@ -572,7 +572,6 @@ function groupPhilosophy(P) {
   <div class="phil" id="philosophy">
     <div class="phil-head rv"><em class="ad-eyebrow">${esc(P.eyebrow)}</em><h2>${esc(P.title)}</h2></div>
     <div class="phil-statement rv${bg ? ' has-bg' : ''}"${bg ? ` style="background-image:url('${bg}')"` : ''}>
-      <span class="phil-label">${esc(P.philLabel)}</span>
       <p class="phil-quote">${nl2br(P.philStatement)}</p>
       ${P.philEn ? `<p class="phil-en">${esc(P.philEn)}</p>` : ''}
       <p class="phil-desc">${esc(P.philDesc)}</p>
