@@ -577,8 +577,9 @@ body.menu-open { overflow: hidden; }
 .phil-values strong { display: block; margin-top: 10px; font-size: 1.35rem; font-weight: 800; color: var(--ink); }
 .phil-values em { display: block; margin-top: 4px; font-style: normal; font-size: .86rem; letter-spacing: .03em; color: var(--ink-soft); }
 .phil-values p { margin-top: 14px; font-size: 1rem; color: var(--ink-soft); word-break: keep-all; }
-.phil-principles { display: grid; grid-template-columns: repeat(2, 1fr); }
-.phil-col { padding: 0 28px; }
+.phil-principles { display: grid; grid-template-columns: repeat(2, 1fr); grid-template-rows: repeat(4, auto); }
+.phil-col { padding: 0 28px; display: grid; grid-row: span 4; grid-template-rows: subgrid; }
+.phil-col ul { display: contents; }
 .phil-col:first-child { padding-left: 4px; }
 .phil-col + .phil-col { border-left: 1px solid var(--line); }
 .phil-col-head { padding: 26px 0 18px; border-bottom: 1px solid var(--line); }
@@ -601,6 +602,9 @@ body.menu-open { overflow: hidden; }
   .phil-values, .phil-principles { grid-template-columns: 1fr; }
   .phil-values li { padding: 26px 4px; }
   .phil-values li + li { border-left: 0; }
+  .phil-principles { grid-template-rows: none; }
+  .phil-col { display: block; }
+  .phil-col ul { display: block; }
   .phil-col, .phil-col:first-child { padding: 0 4px; }
   .phil-col + .phil-col { border-left: 0; margin-top: 18px; }
   .grp-biz-row { grid-template-columns: 1fr; }
