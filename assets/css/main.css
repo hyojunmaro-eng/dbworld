@@ -1272,7 +1272,7 @@ body[data-lang="ko"] .ai-sec h2, body[data-lang="ko"] .ai-contact h2 { line-heig
 .ai-caps li:nth-child(3n) { border-right: 0; }
 .ai-caps li:nth-last-child(-n + 3) { border-bottom: 0; }
 .ai-caps li:hover { background: #F8FBF9; }
-.ai-cap-top { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 26px; }
+.ai-cap-top { display: flex; align-items: flex-start; margin-bottom: 22px; }
 .ai-cap-ic { display: grid; place-items: center; width: 52px; height: 52px; border-radius: 14px; background: var(--green-tint); color: var(--db-green); }
 .ai-cap-ic svg { width: 26px; height: 26px; stroke-width: 1.6; }
 .ai-cap-no { font-size: .82rem; font-weight: 700; letter-spacing: .1em; color: #A3AEB6; }
