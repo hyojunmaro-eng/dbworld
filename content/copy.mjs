@@ -208,16 +208,33 @@ export const copy = {
             ],
           },
         ],
-        vmEyebrow: 'Vision & Mission',
-        vmHeadline: '우리가 하는 사업이\n세계적으로 인류에 기여한다',
-        vmSub: 'An Excellent Global Company',
-        vision: {
-          title: '비전',
-          body: "'An Excellent Global Company'입니다. 이는 '우리가 하는 사업이 세계적으로 인류에 기여한다'는 의미를 담고 있습니다.",
-        },
-        mission: {
-          title: '미션',
-          body: "'기업가 정신과 혁신으로 DB그룹이 참여하는 모든 사업에서 글로벌 전문기업으로서 가장 높은 이익률과 성장률을 만들어 내고, 경영의 모든 면에서 지속해서 최고의 경쟁력을 갖춘 기업이 된다' 입니다.",
+        /* DB그룹 경영이념체계 (그룹 보완·수정본) — 경영이념 → 핵심가치 → 행동원칙 */
+        phil: {
+          eyebrow: 'Management Philosophy',
+          title: 'DB그룹 경영이념체계',
+          philLabel: '경영이념',
+          philStatement: '좋은 기업 DB,\n함께 만드는 행복과 번영',
+          philEn: 'DB \u2014 A Good Company for Shared Happiness and Prosperity',
+          philDesc: "'좋은 기업을 만들어 국가와 사회에 기여한다'는 창업정신을 계승하여, 좋은 기업 DB가 고객·주주·임직원 등 사회 구성원과 함께 행복과 번영을 만들어 간다는 의미를 담고 있습니다.",
+          valuesLabel: '핵심가치',
+          values: [
+            ['도전혁신', 'Challenge & Innovation', '끊임없는 도전과 혁신으로 미래를 개척하고, 새로운 기회와 가치를 창출한다'],
+            ['정도경영', 'Integrity', '법과 원칙을 준수하고, 정직과 책임을 바탕으로 공정하고 투명한 경영을 실천한다'],
+            ['상생협력', 'Mutual Growth', '고객과 인재를 중시하고, 신뢰와 협력으로 함께 성장하며 공동의 번영을 추구한다'],
+          ],
+          principlesLabel: '행동원칙',
+          principles: [
+            { title: '3정신', sub: '조직과 사람에 관한 기본정신', items: [
+              ['질서', '조직의 목표와 각자의 역할을 명확히 인식하고, 규범과 원칙을 준수하며 합리적이고 올바르게 행동한다'],
+              ['신뢰', '주인의식과 공명정대한 자세로 실상을 추구하고, 언행일치와 책임 있는 행동으로 상호간 믿음을 얻는다'],
+              ['사랑', '서로의 입장을 이해하고 배려하며, 진정성 있는 소통과 협력으로 즐겁고 명랑한 일터를 만든다'],
+            ] },
+            { title: '3자세', sub: '일과 성과에 관한 실천자세', items: [
+              ['회사이익 우선', '조직 전체의 이익을 우선하여 판단하고 행동하며, 회사의 지속적인 성장에 기여한다'],
+              ['공부하는 자세', '겸손하고 성실한 자세로 끊임없이 배우고 탐구하며, 창의와 도전으로 변화를 선도하는 전문가가 된다'],
+              ['솔선수범 자기관리', '건전한 정신과 철저한 자기관리로 솔선수범하며, 주도적인 업무수행으로 조직의 발전을 이끈다'],
+            ] },
+          ],
         },
         bizEyebrow: 'Dream Big',
         bizTitle: '주요사업내용',
@@ -856,16 +873,33 @@ export const copy = {
             ],
           },
         ],
-        vmEyebrow: 'Vision & Mission',
-        vmHeadline: 'Our business contributes\nto humanity worldwide',
-        vmSub: 'An Excellent Global Company',
-        vision: {
-          title: 'Vision',
-          body: "'An Excellent Global Company' \u2014 meaning that our business contributes to humanity worldwide.",
-        },
-        mission: {
-          title: 'Mission',
-          body: "'With entrepreneurship and innovation, DB Group creates the highest profitability and growth as a global specialist in every business it enters, and remains the most competitive company in every aspect of management.'",
+        /* DB Group management philosophy system — philosophy → core values → code of conduct */
+        phil: {
+          eyebrow: 'Management Philosophy',
+          title: 'DB Group Management Philosophy',
+          philLabel: 'Management Philosophy',
+          philStatement: 'DB \u2014 A Good Company for\nShared Happiness and Prosperity',
+          philEn: '',
+          philDesc: "Carrying on the founding spirit of 'building a good company to contribute to the nation and society', it means that DB, as a good company, creates happiness and prosperity together with customers, shareholders, employees and all members of society.",
+          valuesLabel: 'Core Values',
+          values: [
+            ['Challenge & Innovation', '', 'We pioneer the future through relentless challenge and innovation, creating new opportunities and value.'],
+            ['Integrity', '', 'We comply with laws and principles and practice fair and transparent management based on honesty and responsibility.'],
+            ['Mutual Growth', '', 'We value our customers and people, grow together through trust and cooperation, and pursue shared prosperity.'],
+          ],
+          principlesLabel: 'Code of Conduct',
+          principles: [
+            { title: 'Three Spirits', sub: 'Basic spirit for the organization and its people', items: [
+              ['Order', 'We clearly understand the goals of the organization and our own roles, follow rules and principles, and act rationally and rightly.'],
+              ['Trust', 'We pursue the truth with ownership and fairness, and earn mutual trust by matching words with deeds and acting responsibly.'],
+              ['Care', 'We understand and consider one another, and create a joyful, cheerful workplace through sincere communication and cooperation.'],
+            ] },
+            { title: 'Three Attitudes', sub: 'Practical attitude toward work and results', items: [
+              ['Company First', 'We judge and act with the interests of the whole organization first, contributing to the company\u2019s sustained growth.'],
+              ['A Learning Mind', 'We keep learning and exploring with humility and sincerity, becoming experts who lead change through creativity and challenge.'],
+              ['Leading by Example', 'We lead by example with a sound mind and rigorous self-discipline, driving the organization forward through proactive work.'],
+            ] },
+          ],
         },
         bizEyebrow: 'Dream Big',
         bizTitle: 'Our Businesses',

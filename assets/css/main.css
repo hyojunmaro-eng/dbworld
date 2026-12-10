@@ -554,13 +554,40 @@ body.menu-open { overflow: hidden; }
 .grp-label span { display: block; font-size: clamp(1.7rem, 2.6vw, 2.2rem); font-weight: 800; line-height: 1.2; }
 .grp-body p { color: var(--ink-soft); margin-bottom: 18px; }
 .grp-body p:last-child { margin-bottom: 0; }
-.grp-vm { text-align: center; padding: clamp(48px, 7vw, 90px) 0 0; }
-.grp-vm h2 { font-size: clamp(1.7rem, 3.2vw, 2.6rem); font-weight: 800; margin-bottom: 10px; }
-.grp-vm-sub { color: var(--ink-soft); letter-spacing: .04em; }
-.grp-vm-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: clamp(24px, 4vw, 60px); max-width: 900px; margin: clamp(30px, 4vw, 50px) auto 0; }
-.grp-vm-card img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 20px; margin-bottom: 20px; }
-.grp-vm-card strong { display: block; font-size: 1.3rem; font-weight: 800; margin-bottom: 10px; }
-.grp-vm-card p { color: var(--ink-soft); font-size: .95rem; }
+/* DB그룹 경영이념체계 — 윤리경영·ESG와 같은 절제된 결(굵은 선·얇은 구분선·회색 번호) */
+.phil { padding-top: clamp(56px, 8vw, 100px); }
+.phil-head { text-align: center; margin-bottom: clamp(28px, 4vw, 44px); }
+.phil-head h2 { font-size: clamp(1.7rem, 3.2vw, 2.6rem); font-weight: 800; }
+.phil-statement { position: relative; text-align: center; padding: clamp(44px, 6vw, 76px) clamp(20px, 5vw, 60px); border-radius: 20px; background: var(--bg-soft); overflow: hidden; }
+.phil-statement.has-bg { background-size: cover; background-position: center; color: #fff; }
+.phil-statement.has-bg::before { content: ""; position: absolute; inset: 0; background: rgba(6, 22, 14, .62); }
+.phil-statement > * { position: relative; }
+.phil-label { display: inline-block; font-size: .9rem; font-weight: 700; letter-spacing: .08em; color: var(--ink-soft); margin-bottom: 18px; }
+.phil-quote { font-size: clamp(1.7rem, 3.4vw, 2.7rem); font-weight: 800; line-height: 1.35; letter-spacing: -.02em; color: var(--ink); word-break: keep-all; }
+.phil-en { margin-top: 12px; font-size: clamp(.95rem, 1.3vw, 1.08rem); color: var(--ink-soft); letter-spacing: .01em; }
+.phil-desc { max-width: 720px; margin: 22px auto 0; font-size: 1rem; color: var(--ink-soft); word-break: keep-all; }
+.phil-statement.has-bg .phil-label, .phil-statement.has-bg .phil-quote, .phil-statement.has-bg .phil-en, .phil-statement.has-bg .phil-desc { color: #fff; }
+.phil-statement.has-bg .phil-en, .phil-statement.has-bg .phil-desc, .phil-statement.has-bg .phil-label { opacity: .88; }
+.phil-block { margin-top: clamp(48px, 6vw, 72px); }
+.phil-sub { font-size: 1.25rem; font-weight: 800; padding-bottom: 16px; border-bottom: 2px solid var(--ink); }
+.phil-values { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); }
+.phil-values li { padding: 30px 28px 32px; border-bottom: 1px solid var(--line); }
+.phil-values li + li { border-left: 1px solid var(--line); }
+.phil-values img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--r); margin-bottom: 22px; }
+.phil-values strong { display: block; margin-top: 10px; font-size: 1.35rem; font-weight: 800; color: var(--ink); }
+.phil-values em { display: block; margin-top: 4px; font-style: normal; font-size: .86rem; letter-spacing: .03em; color: var(--ink-soft); }
+.phil-values p { margin-top: 14px; font-size: 1rem; color: var(--ink-soft); word-break: keep-all; }
+.phil-principles { display: grid; grid-template-columns: repeat(2, 1fr); }
+.phil-col { padding: 0 28px; }
+.phil-col:first-child { padding-left: 4px; }
+.phil-col + .phil-col { border-left: 1px solid var(--line); }
+.phil-col-head { padding: 26px 0 18px; border-bottom: 1px solid var(--line); }
+.phil-col-head strong { font-size: 1.2rem; font-weight: 800; margin-right: 10px; }
+.phil-col-head span { font-size: .95rem; color: var(--ink-soft); }
+.phil-col ul { list-style: none; margin: 0; padding: 0; }
+.phil-col li { padding: 20px 0; border-bottom: 1px solid var(--line); }
+.phil-col li strong { display: block; font-size: 1.08rem; font-weight: 700; color: var(--ink); margin-bottom: 6px; }
+.phil-col li p { font-size: .98rem; color: var(--ink-soft); word-break: keep-all; }
 .grp-biz { padding-top: clamp(56px, 8vw, 100px); text-align: center; }
 .grp-biz > h2 { font-size: clamp(1.7rem, 3.2vw, 2.6rem); font-weight: 800; margin-bottom: clamp(28px, 4vw, 48px); }
 .grp-biz-row { display: grid; grid-template-columns: 300px 1fr; gap: clamp(24px, 3.5vw, 48px); align-items: start; text-align: left; padding: 26px 0; border-top: 1px solid var(--line); }
@@ -571,7 +598,11 @@ body.menu-open { overflow: hidden; }
 .grp-biz-row strong { color: var(--ink); font-weight: 700; }
 @media (max-width: 900px) {
   .grp-sec { grid-template-columns: 1fr; gap: 12px; }
-  .grp-vm-grid { grid-template-columns: 1fr; }
+  .phil-values, .phil-principles { grid-template-columns: 1fr; }
+  .phil-values li { padding: 26px 4px; }
+  .phil-values li + li { border-left: 0; }
+  .phil-col, .phil-col:first-child { padding: 0 4px; }
+  .phil-col + .phil-col { border-left: 0; margin-top: 18px; }
   .grp-biz-row { grid-template-columns: 1fr; }
   .grp-biz-row figure { max-width: 420px; }
 }

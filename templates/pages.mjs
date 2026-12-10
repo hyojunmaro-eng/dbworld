@@ -558,25 +558,41 @@ export function aboutGroup(c) {
       <div><h3>${esc(g.name)}</h3><p>${emph(g.body)}</p></div>
     </div>`).join('')}
   </div>
-  <div class="grp-vm">
-    <em class="ad-eyebrow">${esc(G.vmEyebrow)}</em>
-    <h2>${nl2br(G.vmHeadline)}</h2>
-    <p class="grp-vm-sub">${esc(G.vmSub)}</p>
-    <div class="grp-vm-grid">
-      <div class="grp-vm-card">
-        <img src="/assets/img/group/vision.jpg" alt="" loading="lazy">
-        <strong>${esc(G.vision.title)}</strong>
-        <p>${esc(G.vision.body)}</p>
-      </div>
-      <div class="grp-vm-card">
-        <img src="/assets/img/group/mission.jpg" alt="" loading="lazy">
-        <strong>${esc(G.mission.title)}</strong>
-        <p>${esc(G.mission.body)}</p>
-      </div>
-    </div>
-  </div>
+  ${groupPhilosophy(G.phil)}
 </div></section>`,
   });
+}
+
+/* DB그룹 경영이념체계 — 경영이념 → 핵심가치 → 행동원칙.
+   사진은 선택: assets/img/group/ 에 phil.jpg(경영이념 배경), value-1~3.jpg(핵심가치)를 넣으면 자동으로 나타난다 */
+const grpPhoto = name => existsSync(join(ROOT, 'assets/img/group', name)) ? `/assets/img/group/${name}?v=${fileV(`assets/img/group/${name}`)}` : null;
+function groupPhilosophy(P) {
+  const bg = grpPhoto('phil.jpg');
+  return `
+  <div class="phil" id="philosophy">
+    <div class="phil-head rv"><em class="ad-eyebrow">${esc(P.eyebrow)}</em><h2>${esc(P.title)}</h2></div>
+    <div class="phil-statement rv${bg ? ' has-bg' : ''}"${bg ? ` style="background-image:url('${bg}')"` : ''}>
+      <span class="phil-label">${esc(P.philLabel)}</span>
+      <p class="phil-quote">${nl2br(P.philStatement)}</p>
+      ${P.philEn ? `<p class="phil-en">${esc(P.philEn)}</p>` : ''}
+      <p class="phil-desc">${esc(P.philDesc)}</p>
+    </div>
+    <div class="phil-block">
+      <h3 class="phil-sub rv">${esc(P.valuesLabel)}</h3>
+      <ol class="phil-values">
+        ${P.values.map(([k, en, d], i) => { const img = grpPhoto(`value-${i + 1}.jpg`); return `<li class="rv">${img ? `<img src="${img}" alt="" loading="lazy">` : ''}<span class="eth-no">${String(i + 1).padStart(2, '0')}</span><strong>${esc(k)}</strong>${en ? `<em>${esc(en)}</em>` : ''}<p>${esc(d)}</p></li>`; }).join('')}
+      </ol>
+    </div>
+    <div class="phil-block">
+      <h3 class="phil-sub rv">${esc(P.principlesLabel)}</h3>
+      <div class="phil-principles">
+        ${P.principles.map(g => `<div class="phil-col rv">
+          <div class="phil-col-head"><strong>${esc(g.title)}</strong><span>${esc(g.sub)}</span></div>
+          <ul>${g.items.map(([k, d]) => `<li><strong>${esc(k)}</strong><p>${esc(d)}</p></li>`).join('')}</ul>
+        </div>`).join('')}
+      </div>
+    </div>
+  </div>`;
 }
 
 export function aboutLocation(c) {
